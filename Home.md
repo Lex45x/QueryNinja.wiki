@@ -32,7 +32,10 @@ If you want to speed-up the process - star this repo and this will inspire to in
 
 ## What is QueryNinja?
 
-QueryNinja is a framework that allows to dynamically build and execute queries for different targets.
+Ever wondered how to build dynamic queries with Entity Framework or any other ORM?
+QueryNinja is a answer to your problem. It's a framework that allows to build and execute dynamic queries.
+
+![System Context Diagram](./SystemContextDiagram.png)
 
 ## When you should use it?
 
@@ -64,7 +67,7 @@ QueryNinja consists of three main parts:
  - Sources - can create instances of IQuery implementation
  - Targets - can convert IQuery to the actual request (to SqlServer, ElasticSearch, etc.).
 
-![System Context Diagram](./SystemContextDiagram.png)
+![Container Diagram](./ContainerDiagram.png)
 
 ## Core
 
