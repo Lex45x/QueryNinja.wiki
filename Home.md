@@ -20,10 +20,6 @@
   - [Extensions](#extensions)
     - [Swagger](#swagger)
 - [Contribution](#contribution)
-  - [Naming convensions](#naming-convensions)
-  - [Code quality gates](#code-quality-gates)
-  - [Maintain extensibility](#maintain-extensibility)
-    - [IDefaultFilter interface](#idefaultfilter-interface)
 
 # General
 
@@ -46,15 +42,16 @@ QueryNinja may not fit to high-load application where performance is a key.
 
 ## How to use it?
 
-Check out [Quick Start](./QuickStart.md) for general introduction.
+Check out [Quick Start](/QuickStart.md) for general introduction.  
+Also, you can take a look at example application [HERE](https://query-ninja.herokuapp.com/swagger/)
 
 More details you can found in specific extension documentation.
 
 Sources:
-  - [AspNetCore](./Sources/AspNetCore.md) - allows to get IQuery from Query String.
+  - [AspNetCore](/Sources/AspNetCore.md) - allows to get IQuery from Query String.
 
 Targets:
-  - [Queryable](./Targets/Queryable.md) - allows to apply IQuery on IQueryable interface.
+  - [Queryable](/Targets/Queryable.md) - allows to apply IQuery on IQueryable interface.
 
 ## What if I need smth that QueryNinja don't have?
 
@@ -86,7 +83,7 @@ Currently there are two kinds of QueryComponents: Filters and Ordering Rules.
 
 Allows to filter data in Target.
 Developers can create own implementation of IFilter and use them in QueryNinja. 
-More on that in the [Extensibility](./Extensibility.md).
+More on that in the [Extensibility](/Extensibility.md).
 
 #### IDefaultFilter
 
@@ -116,7 +113,7 @@ Allows to define ordering rules based on the property and order direction.
 
 ### IQueryComponentExtension
 
-Query component extension is a concept that allows [Extensibility](./Extensibility.md).  
+Query component extension is a concept that allows [Extensibility](/Extensibility.md).  
 In general, IQueryComponentExtension knows how to use specific IQueryComponent Type inside Source or Target.
 
 ## Sources
@@ -128,7 +125,7 @@ Main idea is build additional level of abstraction, so the IQuery can come from 
 
 AspNetCore source allows to get IQuery interface inside contoller action methods.  
 Currently, only `[FromQuery]` Binding is supported.
-More details in [AspNetCore Source Documentation](./Sources/AspNetCore.md)
+More details in [AspNetCore Source Documentation](/Sources/AspNetCore.md)
 
 ## Targets
 
@@ -154,12 +151,7 @@ Extension for Swagger allows to generate more or less proper OpenApi documentati
 
 # Contribution
 
-## Naming convensions
-
-## Code quality gates
-
-## Maintain extensibility
-### IDefaultFilter interface
+Details about conribution available in latest [Contribution Guide](../blob/main/CONTRIBUTING.md)
 
 
 
