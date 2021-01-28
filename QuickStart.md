@@ -1,4 +1,4 @@
-- [Quick Start with AspNetCore + EntityFramework](#quick-start-with-aspnetcore--entityframework)
+- [Quick Start with AspNetCore + EntityFrameworkCore](#quick-start-with-aspnetcore--entityframeworkcore)
   - [Example application](#example-application)
   - [Install packages](#install-packages)
   - [Modify exisitng application](#modify-exisitng-application)
@@ -9,7 +9,7 @@
     - [Filter](#filter)
     - [Sort](#sort)
 
-# Quick Start with AspNetCore + EntityFramework
+# Quick Start with AspNetCore + EntityFrameworkCore
 
 Discover how to build AspNetCore applications with dynamic EntityFramework queries with this Quick Start guide.
 
@@ -59,7 +59,7 @@ services.AddSwaggerGen(options =>
 
 ### AspNetCore Controller
 
-To the controller action method add a parameter of type IQuery and [[FromQuery]] attribure.  
+To the controller action method add a parameter of type IQuery and `[FromQuery]` attribure.  
 
 Example:
 

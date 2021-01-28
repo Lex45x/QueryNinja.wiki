@@ -11,7 +11,7 @@
 
 AspNetCore source allow to get IQuery interface as action method parameter.  
 Currently, only binding from QueryString is supported.  
-It is strongly recommended to read about [Extensibility in General](../Extensibility.md)
+It is strongly recommended to read about [Extensibility in General](Extensibility.md)
 
 ## Model Binding
 
