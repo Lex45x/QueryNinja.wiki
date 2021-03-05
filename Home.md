@@ -48,10 +48,10 @@ Also, you can take a look at example application [HERE](https://query-ninja.hero
 More details you can found in specific extension documentation.
 
 Sources:
-  - [AspNetCore](Sources/AspNetCore) - allows to get IQuery from Query String.
+  - [AspNetCore](AspNetCore) - allows to get IQuery from Query String.
 
 Targets:
-  - [Queryable](Targets/Queryable) - allows to apply IQuery on IQueryable interface.
+  - [Queryable](Queryable) - allows to apply IQuery on IQueryable interface.
 
 ## What if I need smth that QueryNinja don't have?
 
@@ -125,7 +125,7 @@ Main idea is build additional level of abstraction, so the IQuery can come from 
 
 AspNetCore source allows to get IQuery interface inside contoller action methods.  
 Currently, only `[FromQuery]` Binding is supported.
-More details in [AspNetCore Source Documentation](Sources/AspNetCore)
+More details in [AspNetCore Source Documentation](AspNetCore)
 
 ## Targets
 
@@ -151,7 +151,7 @@ Extension for Swagger allows to generate more or less proper OpenApi documentati
 
 # Contribution
 
-Details about conribution available in latest [Contribution Guide](../blob/main/CONTRIBUTING)
+Details about conribution available in latest [Contribution Guide](../blob/main/CONTRIBUTING.md)
 
 
 
