@@ -25,8 +25,28 @@ P.S. AspNetCore Source use known QueryComponents to build factories in runtime.
 
 ### How to create own IDefaultFilter?
 
+By default, all Sources and Targets allow to register user-defined IDefaultFilter without significant efforts.  
+More on that in [Queryable source](Queryable) and [AspNetCore Target](AspNetCore) documentations.  
+
+To create own IDefaultFilter you have to define your Operations enum for your filter and implement interface.  
+Make sure that your Operations enum members does not overlap with other IDefaultFilters you are using.  
+
+Sample can be found in the repository for [DatabaseFunctions](https://github.com/Lex45x/QueryNinja/blob/main/QueryNinja.Examples.AspNetCore/Extensions/DatabaseFunctionFilter.cs)
+
+Also, IDefaultFilter should be registered in:  
+```cs
+QueryNinjaExtensions.Configure.RegisterComponent<YourFilter>();
+```
+
 ## How to enable own IQueryComponent in existing Sources and Targets?
 
+To enable custom IQueryComponent in extensions you will have to implement specific descendant of IQueryComponentExtension that belongs to desired Source or Target.
+More on that in [Queryable source](Queryable) and [AspNetCore Target](AspNetCore) documentations. 
+
 ## How to create own Source?
+
+There are only few rules to create own Source:  
+* Your sources should provide valid instances of IQuery interfaces. Default implementaiton can be taken from QueryNinja.Core.
+* If you plan to contribute your Source, make sure you've implemented simplified way of registering for IDefaultFilter.
 
 ## How to create own Target?
