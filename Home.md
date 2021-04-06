@@ -6,12 +6,16 @@
 - [Concept](#concept)
   - [Core](#core)
     - [IQuery](#iquery)
+    - [IDynamicQuery](#idynamicquery)
     - [IQueryComponent](#iquerycomponent)
     - [IFilter](#ifilter)
       - [IDefaultFilter](#idefaultfilter)
       - [CollectionFilter](#collectionfilter)
       - [ComparisonFilter](#comparisonfilter)
     - [OrderingRule](#orderingrule)
+    - [ISelector](#iselector)
+      - [Selector](#selector)
+      - [RenameSelector](#renameselector)
     - [IQueryComponentExtension](#iquerycomponentextension)
   - [Sources](#sources)
     - [AspNetCore](#aspnetcore)
@@ -74,6 +78,11 @@ Is a collection of QueryComponents.
 On a high level Sources and Targets connected via IQuery.  
 As mentioned above, Source produce IQuery and Target consumes it.  
 
+### IDynamicQuery
+
+Same as `IQuery` but additionaly allows to configure projection of the original Entity.  
+For example, client-side can select properties they really need for this request.  
+
 ### IQueryComponent
 
 Minimal unit that describes a part of query.  
@@ -110,6 +119,22 @@ ComparisonFilter provides simple arythmetic comparison operations over types tha
 ### OrderingRule
 
 Allows to define ordering rules based on the property and order direction.
+
+### ISelector
+
+ISelector is interface that allows to specify a projection for orignal query.
+Main scenarious of usage is definition of required properties on the client-side.
+Currently, behavior of ISelector descendants can't be configured.
+
+#### Selector
+
+Selector defines a selection of a single property, while keeping the path to that property the same.  
+For example, property Student.Id will stay Student.Id and Student.University.Name will stay Student.University.Name.
+
+#### RenameSelector
+
+Rename selector allow to put desired property by the specified path.  
+For example, Student.Id can become Student.Identifier and Student.University.Name can become Student.UniversityName.
 
 ### IQueryComponentExtension
 

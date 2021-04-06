@@ -21,6 +21,7 @@ It tries to apply each query parameter to any of the [IQueryComponentFactory](#i
 Built-in support contains everything needed to work with QueryNinja.Core:
 * IDefaultFilter - parameter should look like `filter.{property}.{operation}={value}`. E.g.: `filter.Name.Equals=Alex`;
 * OrderingRule - parameter should look like `order.{property}={direction}`. E.g.: `order.Name=Ascending`
+* Selector - `select={property}` will select property and preserve the path to it and `select.{source}={target}` will take a `source` property and put it under `target` path.
 
 ## Extensibility
 
