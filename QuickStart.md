@@ -132,7 +132,7 @@ Will return array of students with only two fields: `Id` and `GradesCount`.
 
 # Benchmarks
 
-There are 3 processes covered with Benchamrs now:
+There are 3 processes covered with Benchmarks now:
 * ModelBinding
 * Appending IDynamicQuery to IQueryable instance
 * Performance comparison for each particular QueryBuilder
