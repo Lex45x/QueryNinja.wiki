@@ -57,6 +57,7 @@ Sources:
 
 Targets:
   - [Queryable](Queryable) - allows to apply IQuery on IQueryable interface.
+  - [EnityFramework](EntityFramework) - extends Queryable target with EF-specific features.
 
 ## What if I need smth that QueryNinja don't have?
 
