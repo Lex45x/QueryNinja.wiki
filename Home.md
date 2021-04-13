@@ -39,10 +39,11 @@ QueryNinja is a answer to your problem. It's a framework that allows to build an
 
 ## When you should use it?
 
-QueryNinja suitable for low and mid loaded projects.  
+QueryNinja is definitely suitable for low and mid loaded projects.  
+Latest versions has benchmarks that allows to approximate extra time per each request.  
 Main intention to save developers time needed to provide dynamically configured filters for table requests.  
   
-QueryNinja may not fit to high-load application where performance is a key.  
+Extra attention should be paid in case QueryNinja used within high-load application where performance is a key.  
 
 ## How to use it?
 
