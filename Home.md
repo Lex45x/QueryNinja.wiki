@@ -12,6 +12,7 @@
       - [IDefaultFilter](#idefaultfilter)
       - [CollectionFilter](#collectionfilter)
       - [ComparisonFilter](#comparisonfilter)
+      - [ArrayEntryFilter](#arrayentryfilter)
     - [OrderingRule](#orderingrule)
     - [ISelector](#iselector)
       - [Selector](#selector)
@@ -117,6 +118,12 @@ ComparisonFilter provides simple arythmetic comparison operations over types tha
  - `GreaterOrEquals` - use operator
  - `Less` - use operator
  - `LessOrEquals` - use operator
+
+#### ArrayEntryFilter
+
+ArrayEntryFilter provides operations that allow to check property entry in the passed array:
+ - `In` - checks that array contains desired property.
+
 
 ### OrderingRule
 
